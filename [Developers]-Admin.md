@@ -1,1 +1,1 @@
-The admin dashboard uses **React and Redux** along with the built-in API that comes with Bracket. Take a look at the API documentation and fiddle around with components/stylesheets to fix it how you want – that is, when there is API docs.
+The admin dashboard uses **VueJS** along with the built-in API that comes with Bracket. Take a look at the API documentation and fiddle around with components/stylesheets to fix it how you want – that is, when there is API docs.
